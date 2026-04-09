@@ -16,7 +16,7 @@ const PropertySearch = () => {
     }, []);
 
     return (
-        <section className={`transition-all duration-300 relative z-40 ${isSticky ? 'fixed top-[70px] left-0 right-0 py-2 bg-brand-bg/95 backdrop-blur-xl shadow-lg border-b border-gray-200' : '-mt-16 sm:-mt-20 px-4'}`}>
+        <section className={`transition-all duration-300 relative z-40 ${isSticky ? 'hidden md:block fixed top-[70px] left-0 right-0 py-2 bg-brand-bg/95 backdrop-blur-xl shadow-lg border-b border-gray-200' : '-mt-16 sm:-mt-20 px-4'}`}>
             <div className="max-w-6xl mx-auto">
                 <motion.div
                     className={`glass rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] bg-white ${isSticky ? 'p-2' : 'p-6 sm:p-8'}`}

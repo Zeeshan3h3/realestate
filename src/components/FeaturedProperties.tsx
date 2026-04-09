@@ -136,11 +136,11 @@ const FeaturedProperties = () => {
                                     </div>
                                 </div>
 
-                                <div className="flex items-center gap-3 mt-6">
-                                    <button className="flex-1 border border-brand-navy text-brand-navy py-2.5 rounded-xl font-semibold hover:bg-brand-navy hover:text-white transition-colors">
+                                <div className="flex flex-col sm:flex-row items-center gap-3 mt-6">
+                                    <button className="w-full sm:flex-1 border border-brand-navy text-brand-navy py-2.5 rounded-xl font-semibold hover:bg-brand-navy hover:text-white transition-colors">
                                         View Details
                                     </button>
-                                    <a href="tel:9824040239" className="flex-1 bg-brand-gold text-brand-navy py-2.5 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-[#b08d41] transition-colors">
+                                    <a href="tel:9824040239" className="w-full sm:flex-1 bg-brand-gold text-brand-navy py-2.5 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-[#b08d41] transition-colors">
                                         <Phone size={18} /> Call Now
                                     </a>
                                 </div>

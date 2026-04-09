@@ -40,20 +40,20 @@ const About = () => {
                             Whether you are looking for a luxury 3BHK flat on SG Highway, a premium villa in Bopal, or a high-ROI commercial space, our deep local market knowledge ensures you make the right investment.
                         </p>
 
-                        <div className="flex items-center gap-6">
+                        <div className="flex flex-wrap items-center gap-4 sm:gap-6 justify-center lg:justify-start mt-4">
                             <div className="text-center">
-                                <p className="text-3xl font-bold text-brand-navy">10+</p>
-                                <p className="text-gray-500 font-medium">Years Trust</p>
+                                <p className="text-2xl sm:text-3xl font-bold text-brand-navy">10+</p>
+                                <p className="text-gray-500 font-medium text-sm sm:text-base">Years Trust</p>
                             </div>
-                            <div className="w-px h-12 bg-gray-200"></div>
+                            <div className="hidden sm:block w-px h-12 bg-gray-200"></div>
                             <div className="text-center">
-                                <p className="text-3xl font-bold text-brand-navy">500+</p>
-                                <p className="text-gray-500 font-medium">Happy Families</p>
+                                <p className="text-2xl sm:text-3xl font-bold text-brand-navy">500+</p>
+                                <p className="text-gray-500 font-medium text-sm sm:text-base">Happy Families</p>
                             </div>
-                            <div className="w-px h-12 bg-gray-200"></div>
+                            <div className="hidden sm:block w-px h-12 bg-gray-200"></div>
                             <div className="text-center">
-                                <p className="text-3xl font-bold text-brand-navy">100%</p>
-                                <p className="text-gray-500 font-medium">Transparency</p>
+                                <p className="text-2xl sm:text-3xl font-bold text-brand-navy">100%</p>
+                                <p className="text-gray-500 font-medium text-sm sm:text-base">Transparency</p>
                             </div>
                         </div>
                     </motion.div>
