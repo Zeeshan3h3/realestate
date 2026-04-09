@@ -1,0 +1,17 @@
+﻿src/components/ExitIntentPopup.tsx(4,22): error TS7016: Could not find a declaration file for module 'react-scroll'. 'C:/ROAD TO 1L/realEstate/node_modules/react-scroll/modules/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/react-scroll` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-scroll';`
+src/components/Footer.tsx(1,31): error TS2305: Module '"lucide-react"' has no exported member 'Facebook'.
+src/components/Footer.tsx(1,41): error TS2305: Module '"lucide-react"' has no exported member 'Instagram'.
+src/components/Footer.tsx(1,52): error TS2305: Module '"lucide-react"' has no exported member 'Twitter'.
+src/components/Footer.tsx(2,22): error TS7016: Could not find a declaration file for module 'react-scroll'. 'C:/ROAD TO 1L/realEstate/node_modules/react-scroll/modules/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/react-scroll` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-scroll';`
+src/components/Hero.tsx(2,22): error TS7016: Could not find a declaration file for module 'react-scroll'. 'C:/ROAD TO 1L/realEstate/node_modules/react-scroll/modules/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/react-scroll` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-scroll';`
+src/components/LeadCapture.tsx(6,12): error TS6133: 'submitted' is declared but its value is never read.
+src/components/LeadCapture.tsx(6,23): error TS6133: 'setSubmitted' is declared but its value is never read.
+src/components/LeadCapture.tsx(117,26): error TS2304: Cannot find name 'ShieldCheck'.
+src/components/Navbar.tsx(3,22): error TS7016: Could not find a declaration file for module 'react-scroll'. 'C:/ROAD TO 1L/realEstate/node_modules/react-scroll/modules/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/react-scroll` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-scroll';`
+src/components/Testimonials.tsx(2,8): error TS2882: Cannot find module or type declarations for side-effect import of 'slick-carousel/slick/slick.css'.
+src/components/Testimonials.tsx(3,8): error TS2882: Cannot find module or type declarations for side-effect import of 'slick-carousel/slick/slick-theme.css'.
+src/main.tsx(4,8): error TS2882: Cannot find module or type declarations for side-effect import of './index.css'.
